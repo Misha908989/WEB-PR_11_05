@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Форма заявки на вакансію: резюме, контактні дані та досвід роботи">
+  <meta name="keywords" content="форма заявки, резюме, вакансія, замовлення">
+  <meta name="author" content="Захаревич Михайло Васильович">
+  <title>Захаревич Михайло Васильович</title>
+</head>
+<body>
+<header>
+  <img
+    src="https://th.bing.com/th/id/OIP.GNLta9rxiQm5IpSWKJNvPgHaLH?w=132&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3"
+    alt="Логотип базиліки Святого Миколая"
+    title="Логотип"
+    width="80"
+    height="80"
+    align="left"
+    hspace="15">
+  <h1 align="center">Базиліка Святого Миколая (Амстердам)</h1>
+  <br clear="all">
+</header>
+<nav align="center">
+  <a href="index.html"><button>Головна</button></a>
+  <a href="Page1.html"><button>Сторінка 1</button></a>
+  <a href="Page2.html"><button>Сторінка 2</button></a>
+  <a href="Page3.html"><button>Сторінка 3</button></a>
+  <a href="Form1.html"><button>Форма замовлення</button></a>
+</nav>
+<div>
+  <h2 align="center">Форма заявки</h2>
+  <h3>Ваше резюме</h3>
+  <form
+    action="#"
+    method="post"
+    enctype="multipart/form-data">
+    <table
+      width="100%"
+      cellpadding="6"
+      cellspacing="0">
+      <tr>
+        <td><label for="fio">ПІБ:</label> <font color="#CC0000">*</font></td>
+        <td>
+          <input
+            type="text"
+            id="fio"
+            name="fio"
+            size="40"
+            maxlength="80"
+            required>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="pager">Номер пейджера:</label></td>
+        <td>
+          <input
+            type="text"
+            id="pager"
+            name="pager"
+            size="20"
+            maxlength="20">
+        </td>
+      </tr>
+      <tr>
+        <td><label for="status">Статус:</label></td>
+        <td>
+          <select
+            id="status"
+            name="status"
+            size="1">
+            <option value="new" selected>Не опрацьовано</option>
+            <option value="work">В обробці</option>
+            <option value="accepted">Прийнято</option>
+            <option value="rejected">Відхилено</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="job">Вакансія:</label> <font color="#CC0000">*</font></td>
+        <td>
+          <input
+            type="text"
+            id="job"
+            name="job"
+            size="40"
+            maxlength="80"
+            required>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="phone">Контактний телефон:</label> <font color="#CC0000">*</font></td>
+        <td>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            size="25"
+            maxlength="20"
+            required>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="email">E-mail:</label></td>
+        <td>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            size="30"
+            maxlength="60">
+        </td>
+      </tr>
+      <tr>
+        <td valign="top"><label for="exp">Досвід роботи:</label> <font color="#CC0000">*</font></td>
+        <td>
+          <textarea
+            id="exp"
+            name="exp"
+            rows="10"
+            cols="50"
+            wrap="virtual"
+            required></textarea>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="cv">Прикріпити ваше резюме (.zip, .rar, .doc):</label></td>
+        <td>
+          <input
+            type="file"
+            id="cv"
+            name="cv"
+            accept=".zip,.rar,.doc,.docx">
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <input
+            type="submit"
+            value="Додати">
+          <input
+            type="button"
+            value="Застосувати"
+            onclick="alert('Зміни застосовано')">
+          <input
+            type="reset"
+            value="Скинути">
+        </td>
+      </tr>
+    </table>
+    <p><font color="#CC0000">*</font> — поля, обов’язкові для заповнення.</p>
+  </form>
+</div>
+<footer>
+  <p align="center">&copy; Автор: Захаревич Михайло Васильович, група К-329</p>
+</footer>
+</body>
+</html>
